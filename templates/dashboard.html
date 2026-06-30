@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+</head>
+
+<body>
+
+<center>
+
+<h1>Student Management System</h1>
+
+<hr>
+
+<h2>Dashboard</h2>
+
+<hr>
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+
+    {% if messages %}
+
+        {% for category, message in messages %}
+
+            <p>
+
+                <b>{{ message }}</b>
+
+            </p>
+
+        {% endfor %}
+
+    {% endif %}
+
+{% endwith %}
+
+<h3>
+
+Welcome,
+
+{{ username }}
+
+</h3>
+
+<hr>
+
+<table border="1" cellpadding="10">
+
+<tr>
+
+    <th>Total Students</th>
+
+</tr>
+
+<tr>
+
+    <td align="center">
+
+        {{ total_students }}
+
+    </td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<h3>Menu</h3>
+
+<table border="1" cellpadding="10">
+
+<tr>
+
+<td>
+
+<a href="/students">
+
+View Students
+
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<a href="/add-student">
+
+Add Student
+
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<a href="/about">
+
+About Project
+
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<a href="/logout">
+
+Logout
+
+</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<h3>Project Modules</h3>
+
+<ul>
+
+<li>Login Authentication</li>
+
+<li>Dashboard</li>
+
+<li>Student Management</li>
+
+<li>Add Student</li>
+
+<li>Edit Student</li>
+
+<li>Delete Student</li>
+
+<li>MySQL Database</li>
+
+</ul>
+
+<hr>
+
+</center>
+
+</body>
+
+</html>
